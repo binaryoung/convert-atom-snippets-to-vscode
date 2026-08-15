@@ -30,7 +30,7 @@
     "test": "ava"
   },
   "bin": {
-    "convertSnippets": "./src/command.js"
+    "convertSnippets": "./bin/convertSnippets"
   },
   "devDependencies": {
     "ava": "^0.19.1"
